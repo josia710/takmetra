@@ -1,0 +1,24 @@
+/* Takmetra brand tokens v1.1 — import in websites, web apps and Streamlit/Dash themes */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+:root {
+  /* Core palette */
+  --tkm-blue: #38B6FF;       /* highlight, fills, text on black only */
+  --tkm-deep-blue: #0A6FB8;  /* links & text on white (5.3:1) */
+  --tkm-black: #000000;
+  --tkm-charcoal: #191919;   /* body text */
+  --tkm-slate: #5B6670;      /* secondary text */
+  --tkm-grey: #8A96A3;
+  --tkm-mist: #D5DCE3;       /* borders */
+  --tkm-cloud: #F4F6F8;      /* panels */
+  --tkm-ice: #EAF7FF;
+  --tkm-sky: #B9E4FF;
+  --tkm-white: #FFFFFF;
+  /* Status (dashboards only) */
+  --tkm-positive: #1E9E6A; --tkm-warning: #E8A33D; --tkm-negative: #D64545;
+  /* Type */
+  --tkm-font-heading: 'Poppins', Arial, sans-serif;
+  --tkm-font-body: Arial, Helvetica, sans-serif;
+}
+body { font-family: var(--tkm-font-body); color: var(--tkm-charcoal); background: var(--tkm-white); }
+h1, h2, h3 { font-family: var(--tkm-font-heading); font-weight: 700; color: var(--tkm-black); }
+a { color: var(--tkm-deep-blue); }
