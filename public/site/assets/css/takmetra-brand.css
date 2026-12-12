@@ -227,9 +227,18 @@ h1, h2, h3, h4, h5, h6,
 .tj-primary-btn,
 .text-btn,
 .menu_bar,
-.social-links ul li a,
 .subscribe-form button {
   min-height: 44px;
+}
+
+/* Keep social pills circular — min-height alone squashed 28px-wide icons */
+.social-links ul li a {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  aspect-ratio: 1 / 1;
+  flex-shrink: 0;
 }
 
 .tj-primary-btn .btn-icon,
