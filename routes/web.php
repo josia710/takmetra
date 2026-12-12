@@ -18,8 +18,7 @@ Route::get('/insights/{slug}', function (string $slug) {
     ->name('site.insight');
 Route::get('/faq', fn () => app(SitePageController::class)('faq'))->name('site.faq');
 Route::get('/privacy-policy', fn () => app(SitePageController::class)('privacy-policy'))->name('site.privacy');
-Route::get('/team/{slug}', fn (string $slug) => app(SitePageController::class)('team/placeholder'))
-    ->name('site.team');
+Route::redirect('/team/{slug}', '/about')->name('site.team');
 
 Route::get('/contact', [SiteContactController::class, 'show'])->name('site.contact');
 Route::post('/contact', [SiteContactController::class, 'store'])->name('site.contact.store');
