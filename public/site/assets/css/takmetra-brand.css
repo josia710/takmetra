@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap');
+
+:root {
+  --tj-ff-body: Arial, Helvetica, sans-serif;
+  --tj-ff-heading: 'Poppins', Arial, Helvetica, sans-serif;
+  --tj-color-theme-primary: #38B6FF;
+  --tj-color-heading-primary: #191919;
+  --tj-color-text-body: #191919;
+  --tj-color-text-body-2: #5B6670;
+  --tj-color-text-body-3: #5B6670;
+  --tj-color-common-black: #000000;
+  --tj-color-common-white: #FFFFFF;
+  --takmetra-deep-blue: #0A6FB8;
+  --takmetra-cloud: #F4F6F8;
+  --takmetra-mist: #D5DCE3;
+}
+
+body {
+  font-family: var(--tj-ff-body);
+  color: #191919;
+}
+
+h1, h2, h3, h4, h5, h6,
+.banner-title,
+.sec-title,
+.title {
+  font-family: var(--tj-ff-heading);
+  font-weight: 700;
+}
+
+/* Primary buttons: Takmetra Blue + black text (WCAG) */
+.tj-primary-btn,
+.tj-primary-btn .btn-text,
+.tj-primary-btn .btn-text span {
+  color: #000000 !important;
+}
+
+.tj-primary-btn .btn-icon,
+.tj-primary-btn .btn-icon i {
+  color: #000000 !important;
+}
+
+a:not(.tj-primary-btn):not(.btn-text) {
+  /* Deep Blue for text links on light surfaces where theme sets primary */
+}
+
+.sec-heading .sub-title,
+.choose-box .choose-icon i,
+.countup-item .odometer,
+.blog-meta a:hover,
+.footer-widget a:hover {
+  color: var(--takmetra-deep-blue);
+}
+
+/* Phase-2 / demo chrome */
+.takmetra-hide,
+.tj-project-section,
+.tj-award-section,
+.tj-testimonial-section,
+.h6-hero-card-video,
+.header-search,
+.search-popup-overlay,
+.tj-demo-content,
+.mega-menu.tj-demo-menu {
+  display: none !important;
+}
+
+.site-footer,
+.tj-footer-section {
+  background-color: #000000;
+}
+
+.cloud-bg,
+.tj-choose-section,
+.tj-blog-section {
+  background-color: var(--takmetra-cloud);
+}
+
+.cookie-banner {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 9999;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: #000;
+  color: #fff;
+  font-size: 0.875rem;
+}
+
+.cookie-banner[hidden] {
+  display: none !important;
+}
+
+.cookie-banner a {
+  color: #38B6FF;
+}
+
+.cookie-banner .cookie-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.cookie-banner button {
+  border: 1px solid #fff;
+  background: #38B6FF;
+  color: #000;
+  font-weight: 700;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.cookie-banner button[data-cookie="reject"] {
+  background: transparent;
+  color: #fff;
+}
+
+/* Astra follow-up: keep Phase-2 / demo chrome gone even if markup slips back */
+.tj-client-section,
+.tj-client-section-2,
+.tj-pricing-section,
+.tj-pricing-section-2,
+.tj-testimonial-section,
+.tj-testimonial-section-2,
+.tj-award-section,
+.search-popup-overlay,
+.header-search-btn,
+.tj-header-search,
+.skill-area,
+.tj-progress,
+.progress-bar-wrap {
+  display: none !important;
+}
+
+body {
+  line-height: 1.6;
+  background-color: #FFFFFF;
+}
