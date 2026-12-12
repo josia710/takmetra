@@ -16,8 +16,8 @@
   /* Status (dashboards only) */
   --tkm-positive: #1E9E6A; --tkm-warning: #E8A33D; --tkm-negative: #D64545;
   /* Type */
-  --tkm-font-heading: 'Poppins', Arial, sans-serif;
-  --tkm-font-body: Arial, Helvetica, sans-serif;
+  --tkm-font-heading: 'Poppins', sans-serif;
+  --tkm-font-body: 'Poppins', sans-serif;
 }
 body { font-family: var(--tkm-font-body); color: var(--tkm-charcoal); background: var(--tkm-white); }
 h1, h2, h3 { font-family: var(--tkm-font-heading); font-weight: 700; color: var(--tkm-black); }
