@@ -51,8 +51,8 @@ START: Theme Default CSS
   /**
      @Font-Family Declaration
    */
-  --tj-ff-body: 'Mona Sans', sans-serif;;
-  --tj-ff-heading: 'Mona Sans', sans-serif;;
+  --tj-ff-body: 'Poppins', sans-serif;;
+  --tj-ff-heading: 'Poppins', sans-serif;;
   --tj-ff-fontawesome: "Font Awesome 6 Pro";
   /**
      @Font-weight Declaration
@@ -89,7 +89,7 @@ START: Theme Default CSS
   --tj-color-text-body-3: #67787a;
   --tj-color-text-body-4: #18292c;
   --tj-color-text-body-5: rgba(255, 255, 255, 0.8);
-  --tj-color-theme-primary: #1e8a8a;
+  --tj-color-theme-primary: #38B6FF;
   --tj-color-theme-bg: #d8e5e5;
   --tj-color-theme-bg-2: #cee0e0;
   --tj-color-theme-bg-3: #202e30;
@@ -106,7 +106,7 @@ START: Theme Default CSS
   --tj-color-border-2: #313d3d;
   --tj-color-border-3: rgba(255, 255, 255, 0.1490196078);
   --tj-color-border-4: rgba(255, 255, 255, 0.2);
-  --tj-color-border-5: rgba(30, 138, 138, 0.1490196078);
+  --tj-color-border-5: rgba(56, 182, 255, 0.1490196078);
 }
 
 * {
@@ -2173,7 +2173,7 @@ START: Theme Header CSS
   position: relative;
   z-index: 2;
   text-align: center;
-  background: linear-gradient(-45deg, rgba(30, 138, 138, 0.3) 0%, rgba(30, 138, 138, 0) 50%, rgba(30, 138, 138, 0.3) 100%);
+  background: linear-gradient(-45deg, rgba(56, 182, 255, 0.3) 0%, rgba(56, 182, 255, 0) 50%, rgba(56, 182, 255, 0.3) 100%);
   color: var(--tj-color-theme-primary);
   font-size: 40px;
   -ms-flex-negative: 0;
@@ -9746,9 +9746,9 @@ START: Services CSS
   font-size: 70px;
   width: 80px;
   height: 80px;
-  background: linear-gradient(-45deg, rgba(30, 138, 138, 0.3) 0%, rgba(30, 138, 138, 0) 50%, rgba(30, 138, 138, 0.3) 100%);
+  background: linear-gradient(-45deg, rgba(56, 182, 255, 0.3) 0%, rgba(56, 182, 255, 0) 50%, rgba(56, 182, 255, 0.3) 100%);
   border-radius: 50%;
-  border: 1px solid rgba(30, 138, 138, 0.15);
+  border: 1px solid rgba(56, 182, 255, 0.15);
   display: -webkit-inline-box;
   display: -ms-inline-flexbox;
   display: inline-flex;
@@ -16687,8 +16687,8 @@ START: Animate CSS
 
 @-webkit-keyframes pulse3 {
   0% {
-    -webkit-box-shadow: 0 0 0 0px rgba(30, 138, 138, 0.4);
-    box-shadow: 0 0 0 0px rgba(30, 138, 138, 0.4);
+    -webkit-box-shadow: 0 0 0 0px rgba(56, 182, 255, 0.4);
+    box-shadow: 0 0 0 0px rgba(56, 182, 255, 0.4);
   }
   100% {
     -webkit-box-shadow: 0 0 0 8px rgba(0, 0, 0, 0);
@@ -16697,8 +16697,8 @@ START: Animate CSS
 }
 @keyframes pulse3 {
   0% {
-    -webkit-box-shadow: 0 0 0 0px rgba(30, 138, 138, 0.4);
-    box-shadow: 0 0 0 0px rgba(30, 138, 138, 0.4);
+    -webkit-box-shadow: 0 0 0 0px rgba(56, 182, 255, 0.4);
+    box-shadow: 0 0 0 0px rgba(56, 182, 255, 0.4);
   }
   100% {
     -webkit-box-shadow: 0 0 0 8px rgba(0, 0, 0, 0);
@@ -19518,12 +19518,12 @@ START: Home 5 About CSS
   pointer-events: none;
 }
 .h5-client-item .client-logo::after {
-  background: rgba(30, 138, 138, 0.6);
+  background: rgba(56, 182, 255, 0.6);
 }
 .h5-client-item .client-logo:hover {
   border-radius: 100%;
   backdrop-filter: blur(0);
-  background: rgba(30, 138, 138, 0.7);
+  background: rgba(56, 182, 255, 0.7);
 }
 .h5-client-item .client-logo:hover::before, .h5-client-item .client-logo:hover::after {
   opacity: 1;
@@ -19922,8 +19922,8 @@ START: Working process CSS
   }
 }
 .h5-working-process-item .process-step {
-  background-image: -webkit-gradient(linear, left top, left bottom, from(var(--tj-color-theme-primary)), color-stop(116.09%, rgba(30, 138, 138, 0)));
-  background-image: linear-gradient(180deg, var(--tj-color-theme-primary) 0%, rgba(30, 138, 138, 0) 116.09%);
+  background-image: -webkit-gradient(linear, left top, left bottom, from(var(--tj-color-theme-primary)), color-stop(116.09%, rgba(56, 182, 255, 0)));
+  background-image: linear-gradient(180deg, var(--tj-color-theme-primary) 0%, rgba(56, 182, 255, 0) 116.09%);
 }
 .h5-working-process .title {
   color: var(--tj-color-common-white);
@@ -22533,7 +22533,7 @@ START: Hero CSS
   -o-object-fit: cover;
      object-fit: cover;
   padding: 20px 19px 18px;
-  background: linear-gradient(135deg, rgba(30, 138, 138, 0.3) 0%, rgba(30, 138, 138, 0) 50%, rgba(30, 138, 138, 0.3) 100%);
+  background: linear-gradient(135deg, rgba(56, 182, 255, 0.3) 0%, rgba(56, 182, 255, 0) 50%, rgba(56, 182, 255, 0.3) 100%);
   border: 3px solid var(--tj-color-theme-primary);
   border: 2px solid var(--tj-color-border-5);
   -webkit-box-sizing: border-box;
@@ -23997,7 +23997,7 @@ START: Hero CSS
   -o-object-fit: cover;
      object-fit: cover;
   padding: 20px 19px 18px;
-  background: linear-gradient(135deg, rgba(30, 138, 138, 0.3) 0%, rgba(30, 138, 138, 0) 50%, rgba(30, 138, 138, 0.3) 100%);
+  background: linear-gradient(135deg, rgba(56, 182, 255, 0.3) 0%, rgba(56, 182, 255, 0) 50%, rgba(56, 182, 255, 0.3) 100%);
   border: 3px solid var(--tj-color-theme-primary);
   border: 2px solid var(--tj-color-border-5);
   -webkit-box-sizing: border-box;

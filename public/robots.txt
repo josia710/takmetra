@@ -1,9 +1,12 @@
 User-agent: *
 Allow: /
+Allow: /site/assets/
 
-Sitemap: https://www.takmetra.com/sitemap.xml
-
+Disallow: /site/*.html
 Disallow: /dashboard
 Disallow: /settings
 Disallow: /login
 Disallow: /register
+Disallow: /forgot-password
+
+Sitemap: https://www.takmetra.com/sitemap.xml

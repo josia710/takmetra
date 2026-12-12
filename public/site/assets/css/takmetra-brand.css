@@ -118,3 +118,25 @@ a:not(.tj-primary-btn):not(.btn-text) {
   background: transparent;
   color: #fff;
 }
+
+/* Astra follow-up: keep Phase-2 / demo chrome gone even if markup slips back */
+.tj-client-section,
+.tj-client-section-2,
+.tj-pricing-section,
+.tj-pricing-section-2,
+.tj-testimonial-section,
+.tj-testimonial-section-2,
+.tj-award-section,
+.search-popup-overlay,
+.header-search-btn,
+.tj-header-search,
+.skill-area,
+.tj-progress,
+.progress-bar-wrap {
+  display: none !important;
+}
+
+body {
+  line-height: 1.6;
+  background-color: #FFFFFF;
+}
