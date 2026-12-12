@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Talk to Takmetra about your next project. Email info@takmetra.com — we reply within two working days.">
+  <meta name="description" content="Talk to Takmetra about your next project. Email info@takmetra.com or send us a message — we reply within two working days.">
   <title>Contact Takmetra | Accra, Ghana</title>
   <link rel="shortcut icon" type="image/x-icon" href="/site/assets/images/fav.png">
   <link rel="stylesheet" href="/site/assets/css/bootstrap.min.css">

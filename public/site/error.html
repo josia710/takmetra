@@ -91,7 +91,7 @@
           <div class="contact-info">
             <div class="contact-item">
               <span class="subtitle">Phone</span>
-              <a class="contact-link" href="tel:10095447818">+233 XX XXX XXXX</a>
+              <a class="contact-link" href="/contact">+233 XX XXX XXXX</a>
             </div>
             <div class="contact-item">
               <span class="subtitle">Email</span>
@@ -145,7 +145,7 @@
           <div class="contact-info">
             <div class="contact-item">
               <span class="subtitle">Phone</span>
-              <a class="contact-link" href="tel:8089091313">+233 XX XXX XXXX</a>
+              <a class="contact-link" href="/contact">+233 XX XXX XXXX</a>
             </div>
             <div class="contact-item">
               <span class="subtitle">Email</span>
@@ -377,7 +377,7 @@
       <main id="primary" class="site-main">
         <div class="space-for-header"></div>
         <!-- start: Breadcrumb Section -->
-        <section class="tj-page-header section-gap-x" data-bg-image="assets/images/bg/pheader-bg.webp">
+        <section class="tj-page-header section-gap-x" data-bg-image="/site/assets/images/bg/pheader-bg.webp">
           <div class="container">
             <div class="row">
               <div class="col-lg-12">
@@ -397,7 +397,7 @@
               </div>
             </div>
           </div>
-          <div class="page-header-overlay" data-bg-image="assets/images/shape/pheader-overlay.webp"></div>
+          <div class="page-header-overlay" data-bg-image="/site/assets/images/shape/pheader-overlay.webp"></div>
         </section>
         <!-- end: Breadcrumb Section -->
 
@@ -411,12 +411,10 @@
                     <div class="error-img">
                       <img src="/site/assets/images/404/error.webp" alt="">
                     </div>
-                    <h2 class="error-title title-anim">Oooop! Page not found</h2>
-                    <div class="error-desc">You are here because you entered the address of a page that no longer exists
-                      or
-                      has been moved to a different address</div>
+                    <h2 class="error-title title-anim">This page could not be found.</h2>
+                    <div class="error-desc">The link may be broken or the page may have moved.</div>
                     <a class="tj-primary-btn error-btn" href="/">
-                      <span class="btn-text"><span>Go to Home Page</span></span>
+                      <span class="btn-text"><span>Back to home</span></span>
                       <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
                     </a>
                   </div>
@@ -434,10 +432,10 @@
               <div class="col-12">
                 <div class="cta-area">
                   <div class="cta-content">
-                    <h2 class="title title-anim">Let’s Build Future Together.</h2>
+                    <h2 class="title title-anim">Let’s build the evidence together.</h2>
                     <div class="cta-btn wow fadeInUp" data-wow-delay=".6s">
                       <a class="tj-primary-btn btn-dark" href="/contact">
-                        <span class="btn-text"><span>Start a conversation Now</span></span>
+                        <span class="btn-text"><span>Start a conversation</span></span>
                         <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
                       </a>
                     </div>
@@ -466,17 +464,10 @@
                     </a>
                   </div>
                   <div class="footer-text">
-                    <p>Developing personalze our customer journeys to increase satisfaction & loyalty of our expansion.
+                    <p>A consulting and technology firm built by practitioners in data science, research and training.
                     </p>
                   </div>
-                  <div class="award-logo-area">
-                    <div class="award-logo">
-                      <img src="/site/assets/images/footer/award-logo-1.webp" alt="">
-                    </div>
-                    <div class="award-logo">
-                      <img src="/site/assets/images/footer/award-logo-2.webp" alt="">
-                    </div>
-                  </div>
+</div>
                 </div>
               </div>
               <div class="col-xl-3 col-lg-4 col-md-6">
@@ -499,7 +490,7 @@
                     <li><a href="#">Contact us</a></li>
                     <li><a href="#">Team Member</a></li>
                     <li><a href="#">Recognitions</a></li>
-                    <li><a href="careers.html">Careers <span class="badge">New</span></a></li>
+                    <li><a href="mailto:careers@takmetra.com">Careers <span class="badge">New</span></a></li>
                     <li><a href="#">News</a></li>
                     <li><a href="#">Feedback</a></li>
                   </ul>
@@ -529,7 +520,7 @@
                   <div class="footer-contact">
                     <ul>
                       <li>
-                        <a href="tel:10095447818">
+                        <a href="/contact">
                           <span class="icon"><i class="tji-phone-2"></i></span>
                           <span class="text">+233 XX XXX XXXX</span>
                         </a>
@@ -557,7 +548,7 @@
                     </ul>
                   </div>
                   <div class="copyright-text">
-                    <p>&copy; <span>2026</span> <a href="https://themeforest.net/user/theme-junction/portfolio"
+                    <p>&copy; <span>2026</span> <a href="https://takmetra.net/user/takmetra/portfolio"
                         target="_blank">Takmetra</a> All right reserved</p>
                   </div>
                 </div>
@@ -608,7 +599,7 @@
       b.addEventListener('click', function (e) {
         var t = e.target.getAttribute('data-cookie');
         if (!t) return;
-        if (t === 'settings') { location.href = 'privacy-policy.html'; return; }
+        if (t === 'settings') { location.href = '/privacy-policy'; return; }
         localStorage.setItem('takmetra-cookie', t);
         b.hidden = true;
       });
